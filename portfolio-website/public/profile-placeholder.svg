@@ -1,0 +1,6 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="320" fill="#F3F4F6"/>
+<circle cx="160" cy="120" r="50" fill="#9CA3AF"/>
+<path d="M80 240C80 200 115.817 160 160 160C204.183 160 240 200 240 240V280H80V240Z" fill="#9CA3AF"/>
+<text x="160" y="310" text-anchor="middle" fill="#6B7280" font-family="Arial, sans-serif" font-size="14">About Photo</text>
+</svg>
